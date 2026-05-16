@@ -1,0 +1,10 @@
+#root {
+    width: 100%;
+    height: 100%;
+}
+
+.mi-mod{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+    gap: 2rem;
+}

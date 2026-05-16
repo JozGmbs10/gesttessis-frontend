@@ -1,0 +1,157 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+	.my-btn-edit {
+		@apply bg-blue-500 text-white hover:bg-blue-400;
+	}
+
+	.my-btn-delete {
+		@apply bg-red-500 text-white hover:bg-red-400;
+	}
+
+	.my-btn-view {
+		@apply bg-orange-500 text-white hover:bg-orange-400;
+	}
+
+	.my-btn-primary2 {
+		@apply bg-[var(--button-primary-color)] text-white hover:bg-[var(--button-primary-hover-color)];
+	}
+
+	.my-btn-primary {
+		@apply border-transparent text-white bg-[var(--button-primary-color)] hover:bg-[var(--button-primary-hover-color)] focus:outline-none ;
+	}
+
+	.my-btn-secundary {
+		@apply w-52 border-2 border-[var(--button-secundary-color)] text-[var(--button-secundary-color)] bg-transparent hover:bg-[var(--button-secundary-color)] hover:border-[var(--button-secundary-color)] hover:text-white focus:outline-none;
+	}
+
+	.my-btn-default {
+		@apply border-transparent text-gray-700 bg-gray-200 hover:bg-gray-300 focus:outline-none;
+	}
+
+	.btn-plus {
+		background-color: transparent;
+		box-shadow: none !important;
+		border: 0;
+	}
+
+	.btn-plus:hover {
+		background-color: #e5e7eb;
+	}
+
+	.delete-btn,
+	.edit-btn {
+		background-color: transparent;
+		box-shadow: none !important;
+		border: 0;
+		margin: 2px 0px;
+		outline: none !important;
+	}
+
+	.delete-btn:hover {
+		background-color: rgb(254, 99, 99);
+	}
+
+	.edit-btn:hover {
+		background-color: var(--secondary-hover-color);
+	}
+
+	.btn-square-layer {
+		background-color: transparent;
+		box-shadow: none !important;
+		border: 0;
+		margin: 2px 0px;
+		outline: none !important;
+	}
+
+}
+
+:root {
+	font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+	line-height: 1.5;
+	font-weight: 400;
+	color: black;
+	background-color: #242424;
+
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+
+	--primary-color: #4a5d7a;
+	--secondary-color: #536684;
+	--secondary-hover-color: #a0acbd;
+	--tertiary-color: #2a354b;
+	--header-color: #2a354b;
+	--footer-color: #2a354b;
+	--menu-color: #536684;
+	--surface-color: #4a5d7a;
+	--onSurface-color: #ffffff;
+	--table-header-color: #4a5d7a;
+	--button-primary-color: #4a5d7a;
+	--button-secundary-color: #687b9a;
+	--button-primary-hover-color: #687b9a;
+	/* --fallback-b1: white; */
+	/* --table-header-color: #627087; */
+}
+
+a {
+	font-weight: 500;
+	color: #646cff;
+	/* color: var(--primary-color); */
+	text-decoration: inherit;
+}
+
+body {
+	margin: 0;
+	display: flex;
+	place-items: center;
+	min-width: 320px;
+	min-height: 100vh;
+}
+
+h1 {
+	font-size: 3.2em;
+	line-height: 1.1;
+}
+
+button {
+	border-radius: 8px;
+	border: 1px solid transparent;
+	padding: 0.6em 1.2em;
+	font-size: 1em;
+	font-weight: 500;
+	font-family: inherit;
+	/* background-color: #1a1a1a; */
+	cursor: pointer;
+	transition: border-color 0.25s;
+}
+
+h3>img {
+	width: 24px;
+	height: 24px;
+}
+
+:root:has(:is(.modal-open, .modal:target, .modal-toggle:checked + .modal, .modal[open])) {
+	overflow: hidden;
+	scrollbar-gutter: auto;
+}
+
+.modal-backdrop {
+	position: fixed;
+	inset: 0;
+	background-color: #0006 !important;
+	animation: modal-pop 0.2s ease-out;
+}
+
+@keyframes modal-pop {
+	from {
+		opacity: 0;
+	}
+
+	to {
+		opacity: 1;
+	}
+}

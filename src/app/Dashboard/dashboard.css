@@ -1,0 +1,76 @@
+aside {
+	float: left;
+}
+
+.dashboard-content {
+	padding: 4rem 5rem;
+	height: auto;
+
+	/* border: solid 2px salmon; */
+}
+
+.input-container {
+	display: flex;
+	justify-content: space-between;
+}
+
+.main-content {
+	margin-top: 64px;
+	transition: margin-left 0.3s;
+	width: calc(100% - 14rem);
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.menu-expanded {
+	margin-left: 14rem !important;
+}
+
+.menu-collapsed {
+	margin-left: 0;
+	width: 100%;
+}
+
+.mi-mod {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+	gap: 1.5rem;
+}
+
+
+.custom-scrollbar {
+	scrollbar-width: thin;
+	scrollbar-color: rgba(255, 255, 255, 0.1) transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+	width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+	background-color: rgba(255, 255, 255, 0.1);
+	border-radius: 2px;
+}
+
+@media (min-width: 1024px) {
+	.main-content {
+		margin-top: 4rem;
+	}
+}
+
+
+@media (max-width: 1054px) {
+	.input-container {
+		flex-direction: column;
+		gap: 1rem;
+	}
+
+	.main-content {
+		margin-left: 0;
+	}
+}

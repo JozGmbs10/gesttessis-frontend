@@ -1,0 +1,102 @@
+.campo-main{
+    display: inline-flex;
+    cursor: pointer;
+    user-select: none;
+    appearance: none;
+    height: 3rem;
+    min-height: 3rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    font-size: 0.875rem;
+    font-size: 1rem;
+    line-height: 1.25rem;
+    line-height: 2;
+    border-radius: var(--rounded-btn, 0.5rem);
+    border-width: 1px;
+    border-color: transparent;
+    --tw-bg-opacity: 1;
+    background-color: var(--fallback-b1,oklch(var(--b1)/var(--tw-bg-opacity)));  
+}
+
+.campo-main:focus {
+    outline: 2px solid #93C3FD !important;
+    border-color: transparent !important;   
+}
+
+.campo-main:focus:not(:focus-visible) {
+    outline: none;
+}
+
+.campo-main:focus-visible {
+    outline: 2px solid #93C3FD;
+    border-color: transparent !important;   
+}
+
+.item-list {
+    cursor: default;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.options-list-enter {
+    opacity: 0;
+    transform: scaleY(0);
+    transform-origin: top;
+}
+
+.options-list-enter-active {
+    opacity: 1;
+    transform: scaleY(1);
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.options-list-exit {
+    opacity: 1;
+    transform: scaleY(1);
+}
+
+.options-list-exit-active {
+    opacity: 0;
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+/* Despliegue hacia arriba */
+.options-list-up-enter{
+    opacity: 0;
+    transform: scaleY(0);
+    transform-origin: bottom;
+}
+
+.options-list-up-enter-active {
+    opacity: 1;
+    transform: scaleY(1);
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.options-list-up-exit {
+    opacity: 1;
+    transform: scaleY(1);
+}
+
+.options-list-up-exit-active {
+    opacity: 0;
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.options-list-focus {
+    box-shadow: 0px 0px 1px 2px #93C3FD !important;
+    transition-property: none !important;
+    border-color: transparent !important;
+}
+
+.options-list-focus:focus-within {
+    box-shadow: 0px 0px 1px 2px #93C3FD !important;
+    transition-property: none !important;
+    border-color: transparent !important;
+}

@@ -1,0 +1,258 @@
+/* CAMPOS INCORRECTOS */
+
+.campoIncorrecto {
+    border-color: transparent !important;
+    outline: 2px solid #f93b3b;
+}
+
+.inputError {
+    font-size: 0.85rem;
+    margin-top: 2px;
+    color: #ff1616;
+    display: none;
+    line-height: 1.25;
+}
+
+.inputError-activo {
+    display: block;
+}
+
+.slide-in-top {
+    -webkit-animation: slide-in-top 0.1s ease-in-out both;
+    animation: slide-in-top 0.1s ease-in-out both;
+}
+
+@-webkit-keyframes slide-in-top {
+    0% {
+        -webkit-transform: translateY(-10px);
+        transform: translateY(-10px);
+        opacity: 0;
+    }
+
+    100% {
+        -webkit-transform: translateY(0);
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slide-in-top {
+    0% {
+        -webkit-transform: translateY(-10px);
+        transform: translateY(-10px);
+        opacity: 0;
+    }
+
+    100% {
+        -webkit-transform: translateY(0);
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* INPUT PERSONALIZADO */
+
+.myinput {
+    flex-shrink: 1;
+    appearance: none;
+    height: 3rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    border-radius: var(--rounded-btn, 0.5rem);
+    border-width: 1px;
+    border-color: transparent;
+    --tw-bg-opacity: 1;
+    background-color: var(--fallback-b1, oklch(var(--b1)/var(--tw-bg-opacity)));
+}
+
+.myinput:focus,
+.myinput:focus-within {
+    outline: 2px solid #93C3FD;
+    border-color: transparent;
+}
+
+.my-inputSufijo {
+    flex-shrink: 1;
+    appearance: none;
+    height: 3rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    border-radius: var(--rounded-btn, 0.5rem);
+    border-width: 1px;
+    border-color: transparent;
+    --tw-bg-opacity: 1;
+    background-color: var(--fallback-b1, oklch(var(--b1)/var(--tw-bg-opacity)));
+}
+
+.my-inputSufijo:focus,
+.my-inputSufijo:focus-within {
+    /* box-shadow: 0px 0px 1px 2px #93C3FD; */
+    outline: 2px solid #93C3FD;
+    border-color: transparent;
+}
+
+.mytextarea {
+    min-height: 3rem;
+    flex-shrink: 1;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 0.7rem;
+    padding-bottom: 0.7rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    border-radius: var(--rounded-btn, 0.5rem);
+    border-width: 1px;
+}
+
+.my-modal {
+    @apply text-base;
+}
+
+/* Estilos para el 'MultiSelect' -> class: - */
+
+.dropdown-container {
+    height: 3rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    border-radius: var(--rounded-btn, 0.5rem) !important;
+    border-width: 1px;
+    border-color: transparent;
+    --tw-bg-opacity: 1;
+    background-color: var(--fallback-b1, oklch(var(--b1)/var(--tw-bg-opacity)));
+}
+
+.dropdown-container:focus-within {
+    outline: 2px solid #93C3FD !important;
+    /* box-shadow: 0px 0px 1px 2px #93C3FD !important; */
+    transition-property: none !important;
+    border-color: transparent !important;
+}
+
+.dropdown-heading {
+    height: 100% !important;
+    cursor: pointer !important;
+}
+
+/* Estilos para el 'DataPicker' -> class: styleDatePicker */
+
+.styleDatePicker span {
+    padding-left: 0.2rem;
+    padding-right: 0.2rem;
+}
+
+.styleDatePicker input:focus {
+    outline: none;
+}
+
+.styleDatePicker>div {
+    width: 100%;
+    height: 3rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    border-width: 1px;
+    --tw-bg-opacity: 1;
+    border: none;
+    background-color: transparent;
+    color: black;
+
+}
+
+.styleDatePicker>div>div {
+    border-radius: var(--rounded-btn, 0.5rem);
+    padding-left: 1rem;
+    padding-right: 1rem;
+    border-width: 1px;
+    background-color: var(--fallback-b1, oklch(var(--b1)/var(--tw-bg-opacity)));
+    border-color: var(--fallback-bc, oklch(var(--bc)/0.2));
+}
+
+.styleDatePicker abbr {
+    text-decoration: none;
+}
+
+.styleDatePicker .react-calendar__year-view__months__month,
+.styleDatePicker .react-calendar__decade-view__years__year,
+.styleDatePicker .react-calendar__century-view__decades__decade {
+    padding: 1.1rem 0.5rem !important;
+}
+
+.styleDatePicker .react-calendar__navigation {
+    justify-content: center;
+}
+
+/* Estilos para 'EditableCell' -> class: my-editableCell */
+
+.my-editableCell {
+    padding: 0.5rem 0.1rem;
+    background-color: white;
+}
+
+.my-editableCell:focus {
+    outline-width: 1px;
+    outline-style: solid;
+    outline-color: var(--fallback-bc, oklch(var(--bc)/0.2));
+}
+
+.my-editableCell:hover {
+    outline-width: 1px;
+    outline-style: solid;
+    outline-color: var(--fallback-bc, oklch(var(--bc)/0.2));
+}
+
+/* TAB PERSONALIZADO */
+
+.my-tab {
+    @apply tab;
+    height: auto;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    background-color: transparent;
+    border-width: 2px;
+    border-color: var(--button-secundary-color);
+}
+
+.my-tab:hover {
+    background-color: var(--button-secundary-color);
+    color: white;
+}
+
+.my-tab-active,
+.my-tab-active:hover {
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    background-color: var(--surface-color);
+    color: white;
+    border: none;
+}
+
+#DataTableIdeaView div[class*="jDljLp"] {
+    overflow: hidden;
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+
+@media (min-width: 1024px) {
+    #DataTableIdeaView>div[class*="Nfhbm"],
+    #DataTableIdeaView div[class*="loALxj"] {
+        overflow: visible;
+        z-index: 1;
+    }
+}
+
+div[class*="fXCAyl"]{
+    background-color: var(--table-header-color);
+}
+
+/* DESHABILITADO -> class: my-btn-disabled */
+
+.my-btn-disabled, .my-btn-disabled[disabled], .my-btn-disabled:disabled {
+    background-color: var(--fallback-n, oklch(var(--n) / var(--tw-bg-opacity)));
+    --tw-bg-opacity: 0.2;
+    color: var(--fallback-bc, oklch(var(--bc) / var(--tw-text-opacity)));
+    --tw-text-opacity: 0.2;
+}
+
+/* Estilos para el 'Multi-Select' -> SOBRESCRITO */
+
+.dropdown-heading {
+    padding: 0px 16px !important;
+}

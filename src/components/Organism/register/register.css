@@ -1,0 +1,27 @@
+.registro-container {
+    width: 70%;
+    height: 100%;
+}
+
+.form{
+    width: 100%;
+    background-color: #E1E1E1;
+    padding: 0 400px;
+}
+
+.btn-izq {
+    width: 100%;
+    border-radius: 0.5rem 0px 0px 0.5rem !important;
+    border: none;
+}
+
+.btn-der {
+    width: 100%;
+    border-radius: 0px 0.5rem 0.5rem 0px !important;
+    border: none;
+}
+
+.btn-der:hover, .btn-izq:hover {
+    background-color: var(--button-primary-hover-color) !important;
+    color: white;
+}

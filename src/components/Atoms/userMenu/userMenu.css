@@ -1,0 +1,64 @@
+/* Ajuste del UserMenu */
+.user-menu {
+    background-color: var(--menu-color);
+    height: 100vh;
+    position: fixed;
+    top: 64px;
+    left: 0;
+    padding: 1rem;
+}
+
+.user-menu svg {
+    fill: green;
+    margin-right: 0.5rem;
+}
+
+.item-menu {
+    padding: 1rem !important;
+    color:green;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.item-menu:hover {
+    background-color: var(--fallback-bc, oklch(var(--bc) / 0.2)) !important;
+}
+
+li a:hover {
+	/* color: #83f253; */
+	color: #7f8eff;
+}
+
+
+.custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.3) transparent;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 2px;
+  }
+  
+  .filter-white {
+    filter: brightness(0) invert(1);
+  }
+  
+  @media (max-width: 768px) {
+    .menu-expanded {
+      transform: translateX(0);
+    }
+  
+    .menu-collapsed {
+      transform: translateX(-100%);
+    }
+  }

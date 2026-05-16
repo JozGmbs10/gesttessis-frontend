@@ -1,0 +1,18 @@
+
+.mod-height-36 {
+    height: 12rem; /* ajusta el valor según tus necesidades */
+}
+
+
+@media (min-width: 768px) {
+    .md-custom-height {
+        height: 22rem; /* Ajusta el valor. Si es: > 768px*/
+    }
+}
+
+@media (max-width: 767px) {
+    .mod-height-36 {
+        max-height: 20.5vh;
+        max-width: 70vw;
+    }
+}
